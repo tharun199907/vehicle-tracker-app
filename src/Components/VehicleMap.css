@@ -1,0 +1,6 @@
+.custom-car-icon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: translateY(-5px);
+}
